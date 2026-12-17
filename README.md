@@ -12,7 +12,8 @@ batch seq, and lists its `orders` there. Entries require broad, sustained
 buying -- several distinct buyers, buy flow well above sell flow over the last
 ~300 slots, price rising but not parabolic, no creator selling, and at least
 4 SOL of real curve liquidity so the order stays a small slice of the pool.
-Positions are 0.10-0.18 SOL, at most five open, each mint traded once, with a
+Positions are 0.10-0.18 SOL, at most the harness cap of open positions
+(five in this sprint), each mint traded once, with a
 -18% stop-loss, +45% take-profit, a trailing stop armed at +25%, a ~30-minute
 time stop, stale/flow-flip exits, a global loss budget that halts new buys,
 and a flatten near the end of the window so PnL is realised, not marked.
